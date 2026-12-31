@@ -36,12 +36,6 @@
       "type": "node-terminal",
       "request": "launch",
       "command": "cd ${workspaceFolder}/ui && yarn dev:landuse --host"
-    },
-    {
-      "name": "Public UI",
-      "type": "node-terminal",
-      "request": "launch",
-      "command": "cd ${workspaceFolder}/ui-public && yarn dev --host"
     }
   ],
   "compounds": [
