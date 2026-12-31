@@ -11,7 +11,3 @@
 ## ui/
 
 -
-
-## ui-public/
-
-Ignore this subdirectory completely.
